@@ -1,5 +1,3 @@
-# ¿Como hacer mi commit?
-
 Escribir buenos mensajes de commit nos ayudará a entender posibles errores en el futuro o cuando busquemos optimizar el código. A continuación se muestra algunas reglas simples si planea aportar en el proyecto.
 
 Estrutura de un commit:
